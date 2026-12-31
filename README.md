@@ -7,10 +7,27 @@
   <i>Homebrew</i>
 </h1>
 
-1Password's [Homebrew tap](https://docs.brew.sh/Taps) listing the products that can be installed using Homebrew.
+This [Homebrew tap](https://docs.brew.sh/Taps) is retired and no longer updated. [1Password CLI](https://developer.1password.com/docs/cli/) is available from Homebrew's own [cask repository](https://formulae.brew.sh/cask/1password-cli) instead.
 
-## Available products
+## Install 1Password CLI
 
-| Name | Description | Installation command |
-|------|-------------|----------------------|
-| [1password-cli](https://developer.1password.com/docs/cli/) | Command-line interface for 1Password | `brew install --cask 1password/tap/1password-cli` |
+```shell
+brew install 1password-cli
+```
+
+## If you installed 1Password CLI from this tap
+
+Update Homebrew, which switches your installation to Homebrew's `1password-cli` cask, then upgrade:
+
+```shell
+brew update
+brew upgrade --cask 1password-cli
+```
+
+`brew update` may list `1password-cli` as a deleted cask. Your installed copy stays in place.
+
+You can then remove this tap:
+
+```shell
+brew untap 1password/tap
+```
